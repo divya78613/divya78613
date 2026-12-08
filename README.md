@@ -1,93 +1,87 @@
-<!-- PROFILE HEADER -->
-<div align="center">
+# Divya S.
+### Software Developer | Web Development | AI & Technology
 
-# 💜 Hi, I'm Divya S.
+Building practical digital solutions through code, creativity, and continuous learning.
 
-### Aspiring Software Developer | BCA Student | Tech Enthusiast
-
-*Building ideas into real-world digital experiences.*
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=A970FF&center=true&vCenter=true&width=500&lines=Frontend+Developer;Creative+Problem+Solver;Learning+%26+Building+Every+Day" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-9B6DDB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divya-s-5804782b5/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-9B6DDB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/divya78613)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/divya-s-5804782b5/) · [GitHub](https://github.com/divya78613)
 
 ---
 
-## 👩‍💻 About Me
+## PROFILE
 
-- 🎓 BCA Student at D.K.M College for Women (Autonomous).
-- 💻 Interested in Software Development and Web Technologies.
-- 🚀 Building practical projects and interactive applications.
-- 🧠 Exploring programming, AI and cybersecurity.
-- 🌱 Always learning new technologies and improving my skills.
+I am a BCA student passionate about software development, modern web technologies, and emerging technologies.
 
-## 🛠️ Tech Stack
+I enjoy transforming ideas into functional applications, exploring new tools, and developing solutions that combine usability with technology.
 
-**Frontend Development**
+**Current Focus**
+- Web Application Development
+- Programming and Problem Solving
+- Artificial Intelligence Applications
+- Database Management
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+---
 
-**Programming & Database**
+## TECHNICAL SKILLS
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+| Category | Technologies |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| Programming | Python, C++, Dart |
+| Database | SQL, Firebase |
+| Frameworks | Flutter, Next.js |
+| Tools | Git, GitHub, VS Code |
 
-**Tools & Technologies**
+---
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+## SELECTED PROJECTS
 
-## 🚀 Featured Projects
-
-### 1. CODEBREAK
+### CODEBREAK
 **Gamified Programming & Cybersecurity Learning Platform**
 
-- Interactive platform featuring 18 coding and cybersecurity games.
-- Includes programming challenges, missions, XP, coins and achievements.
-- Technologies: HTML, CSS, JavaScript.
+A web-based interactive learning platform featuring 18 coding and cybersecurity games, programming challenges, missions, and player progression.
 
-### 2. DKM Aided ERP
-**College Enterprise Resource Planning Application**
+`HTML` `CSS` `JavaScript`
 
-- Developing a role-based college management platform.
-- Designed for Admin, HOD, Staff, Student and IQAC workflows.
-- Technologies: Flutter, Dart, Firebase.
+### DKM AIDED ERP
+**Role-Based College ERP Application**
 
-### 3. ROBOGUIDE AI
+Developing a college ERP application with role-based dashboards and academic workflows for administrators, HODs, staff, students, and IQAC.
+
+`Flutter` `Dart` `Firebase`
+
+### ROBOGUIDE AI
 **AI-Powered Robotics Learning Assistant**
 
-- Developing an AI-based robotics learning assistant.
-- Focuses on interactive learning and AI-powered responses.
-- Technologies: Next.js, TypeScript, Gemini API.
+Developing an AI-powered learning assistant focused on robotics education and interactive responses.
 
-## 📊 GitHub Statistics
+`Next.js` `TypeScript` `Gemini API`
+
+---
+
+## GITHUB OVERVIEW
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=divya78613&show_icons=true&theme=midnight-purple&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya78613&layout=compact&theme=midnight-purple&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=divya78613&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9C9D1" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya78613&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=C9C9D1" width="48%" />
 
 </div>
 
-## 🤝 Connect With Me
+---
 
-- 💼 LinkedIn: [Divya S.](https://www.linkedin.com/in/divya-s-5804782b5/)
-- 💻 GitHub: [divya78613](https://github.com/divya78613)
+## CONNECT
+
+**LinkedIn:** [Connect with me](https://www.linkedin.com/in/divya-s-5804782b5/)
+
+**GitHub:** [Explore my repositories](https://github.com/divya78613)
 
 ---
 
 <div align="center">
 
-### 💜 "Dream. Develop. Deploy."
+*Learning continuously. Building meaningfully. Growing through technology.*
 
-*Thanks for visiting my profile!*
+**DIVYA S.**
 
 </div>
