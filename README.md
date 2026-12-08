@@ -1,87 +1,112 @@
-# Divya S.
-### Software Developer | Web Development | AI & Technology
-
-Building practical digital solutions through code, creativity, and continuous learning.
-
-[LinkedIn](https://www.linkedin.com/in/divya-s-5804782b5/) · [GitHub](https://github.com/divya78613)
-
----
-
-## PROFILE
-
-I am a BCA student passionate about software development, modern web technologies, and emerging technologies.
-
-I enjoy transforming ideas into functional applications, exploring new tools, and developing solutions that combine usability with technology.
-
-**Current Focus**
-- Web Application Development
-- Programming and Problem Solving
-- Artificial Intelligence Applications
-- Database Management
-
----
-
-## TECHNICAL SKILLS
-
-| Category | Technologies |
-|---|---|
-| Frontend | HTML, CSS, JavaScript |
-| Programming | Python, C++, Dart |
-| Database | SQL, Firebase |
-| Frameworks | Flutter, Next.js |
-| Tools | Git, GitHub, VS Code |
-
----
-
-## SELECTED PROJECTS
-
-### CODEBREAK
-**Gamified Programming & Cybersecurity Learning Platform**
-
-A web-based interactive learning platform featuring 18 coding and cybersecurity games, programming challenges, missions, and player progression.
-
-`HTML` `CSS` `JavaScript`
-
-### DKM AIDED ERP
-**Role-Based College ERP Application**
-
-Developing a college ERP application with role-based dashboards and academic workflows for administrators, HODs, staff, students, and IQAC.
-
-`Flutter` `Dart` `Firebase`
-
-### ROBOGUIDE AI
-**AI-Powered Robotics Learning Assistant**
-
-Developing an AI-powered learning assistant focused on robotics education and interactive responses.
-
-`Next.js` `TypeScript` `Gemini API`
-
----
-
-## GITHUB OVERVIEW
+<!--
+  DIVYA S. | Developer Portfolio
+  Theme: Midnight Emerald + Electric Mint
+-->
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=divya78613&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9C9D1" width="48%" />
+# DIVYA S.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya78613&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=C9C9D1" width="48%" />
+### SOFTWARE DEVELOPER IN PROGRESS
+
+**Building ideas. Engineering solutions. Exploring possibilities.**
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00D6A0&center=true&vCenter=true&width=550&lines=Web+Development;Application+Development;Artificial+Intelligence;Creative+Problem+Solving" />
+
+[LinkedIn](https://www.linkedin.com/in/divya-s-5804782b5/) &nbsp;·&nbsp; [GitHub](https://github.com/divya78613)
 
 </div>
 
 ---
 
-## CONNECT
+## 01 — INTRODUCTION
 
-**LinkedIn:** [Connect with me](https://www.linkedin.com/in/divya-s-5804782b5/)
+I'm Divya, a BCA student passionate about software development, modern technologies, and building meaningful digital experiences.
 
-**GitHub:** [Explore my repositories](https://github.com/divya78613)
+I enjoy experimenting with ideas, developing practical applications, and continuously expanding my technical knowledge.
+
+**Currently exploring**
+- Modern Web Development
+- Application Development
+- Artificial Intelligence
+- Programming & Problem Solving
+
+---
+
+## 02 — TECHNOLOGY STACK
+
+**PROGRAMMING**
+
+![Python](https://img.shields.io/badge/Python-101820?style=for-the-badge&logo=python&logoColor=00D6A0)
+![C++](https://img.shields.io/badge/C%2B%2B-101820?style=for-the-badge&logo=cplusplus&logoColor=00D6A0)
+![JavaScript](https://img.shields.io/badge/JavaScript-101820?style=for-the-badge&logo=javascript&logoColor=00D6A0)
+
+**WEB & APPLICATION DEVELOPMENT**
+
+![HTML5](https://img.shields.io/badge/HTML5-101820?style=for-the-badge&logo=html5&logoColor=00D6A0)
+![CSS3](https://img.shields.io/badge/CSS3-101820?style=for-the-badge&logo=css3&logoColor=00D6A0)
+![Flutter](https://img.shields.io/badge/Flutter-101820?style=for-the-badge&logo=flutter&logoColor=00D6A0)
+![Next.js](https://img.shields.io/badge/Next.js-101820?style=for-the-badge&logo=nextdotjs&logoColor=00D6A0)
+
+**DATABASE & TOOLS**
+
+![SQL](https://img.shields.io/badge/SQL-101820?style=for-the-badge&logo=mysql&logoColor=00D6A0)
+![Firebase](https://img.shields.io/badge/Firebase-101820?style=for-the-badge&logo=firebase&logoColor=00D6A0)
+![Git](https://img.shields.io/badge/Git-101820?style=for-the-badge&logo=git&logoColor=00D6A0)
+![GitHub](https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=00D6A0)
+
+---
+
+## 03 — FEATURED PROJECTS
+
+### 01. CODEBREAK
+**Gamified Programming & Cybersecurity Platform**
+
+An interactive learning platform featuring 18 educational games, coding challenges, missions, and player progression.
+
+`HTML` `CSS` `JavaScript`
+
+### 02. DKM AIDED ERP
+**College Enterprise Resource Planning**
+
+A role-based college ERP application designed to support academic and administrative workflows.
+
+`Flutter` `Dart` `Firebase`
+
+### 03. ROBOGUIDE AI
+**AI-Powered Robotics Learning Assistant**
+
+An AI-driven educational application focused on robotics concepts and interactive learning.
+
+`Next.js` `TypeScript` `Gemini API`
+
+---
+
+## 04 — GITHUB INSIGHTS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=divya78613&show_icons=true&hide_border=true&bg_color=101820&title_color=00D6A0&icon_color=00D6A0&text_color=D9E2E8" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divya78613&layout=compact&hide_border=true&bg_color=101820&title_color=00D6A0&text_color=D9E2E8" width="49%" />
+
+</div>
+
+---
+
+## 05 — LET'S CONNECT
+
+| Platform | Profile |
+|---|---|
+| LinkedIn | [Connect with me](https://www.linkedin.com/in/divya-s-5804782b5/) |
+| GitHub | [Explore my work](https://github.com/divya78613) |
 
 ---
 
 <div align="center">
 
-*Learning continuously. Building meaningfully. Growing through technology.*
+### THINK. BUILD. INNOVATE.
 
-**DIVYA S.**
+<sub>Designed & maintained by Divya S.</sub>
 
 </div>
